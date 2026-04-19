@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@300;400;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Noto Sans Arabic", ui-sans-serif, system-ui, sans-serif;
+  --color-qatar-maroon: #8D1B3D;
+  --color-qatar-gold: #C19B64;
+  --color-qatar-slate: #1F2937;
+  --color-qatar-gray-light: #F3F4F6;
+}
+
+@layer base {
+  html {
+    direction: rtl;
+    font-family: var(--font-sans);
+  }
+}
+
+.advisor-bg {
+  background: radial-gradient(circle at 10% 20%, rgba(141, 27, 61, 0.05) 0%, transparent 40%),
+              radial-gradient(circle at 90% 80%, rgba(193, 155, 100, 0.05) 0%, transparent 40%);
+}
+
+.geo-shadow {
+  box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);
+}

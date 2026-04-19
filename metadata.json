@@ -1,0 +1,10 @@
+{
+  "name": "بوابة رواد قطر",
+  "description": "تطبيق متكامل لدعم رواد الأعمال الناشئين في قطر، يوفر خطط عمل، متطلبات الترخيص، حاضنات الأعمال، وفرص التمويل تماشياً مع رؤية قطر الوطنية 2030.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "AI Business Advisor",
+    "Roadmap Generator",
+    "Resources Directory"
+  ]
+}
